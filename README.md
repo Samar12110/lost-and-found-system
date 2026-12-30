@@ -4,7 +4,7 @@ A full-stack web app for reporting and recovering lost items. You report a lost 
 
 College project by **Samar Vijay Singh**, **Anup Shahi** and **Nishant Kumar**.
 
-Original repository, where the work started: https://github.com/AnupShahi07/Online-lost-found-system-website.
+The college team started from this repository: https://github.com/AnupShahi07/Online-lost-found-system-website
 
 ## What it does
 
@@ -42,4 +42,4 @@ Flask (Python) for the API, MySQL for items, Firebase for authentication and the
 ## Notes
 
 - There is no live demo. The Firebase project belongs to the original author and its key is not published.
-- Screenshots of every screen are in `project/images`.
+- The images in `project/images` are the illustrations used by the front end, not UI screenshots.
